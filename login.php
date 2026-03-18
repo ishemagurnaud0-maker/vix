@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -102,7 +104,7 @@
     <div id="registration">
         <h1>Welcome back, to <span id="accent"> VIX</span></h1>
         <h2>LOGIN</h2>
-        <form action="#" method="post">
+        <form action="includes/login.inc.php" method="POST" autocomplete="off">
             
             <div>
             <label for="username">Username:</label><br>
@@ -115,7 +117,7 @@
             </div>
             <a href="password.html"style="text-decoration:none; margin-left:px; font size: 6px; color:blue; margin-top: 0%; font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;">Forgot Password? </a><br><br>
                                     
-            <button type="submit" class="login" id="lg
+            <button type="submit" name="submit" class="login" id="lg
             ">Login</button><br><br><br>
 
 
@@ -124,7 +126,7 @@
 <div>
 
             <p id="header">Don't have an account?  
-            <a href="signup.html">Sign Up! </a> </p>
+            <a href="signup.php">Sign Up! </a> </p>
     
 </div>
             
@@ -153,3 +155,4 @@
 
 
 </html>
+

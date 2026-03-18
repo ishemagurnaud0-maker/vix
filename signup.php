@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -197,7 +199,7 @@ height: 25px;
         </div>
 
     <div id="right-hand">
-    <form action="#" method="post">
+    <form action="includes/signup.inc.php" method="POST" autocomplete="off">
         <div id="left-hand">
             
             </div>
@@ -227,7 +229,7 @@ height: 25px;
         <button type="submit" class="signup">Sign Up</button><br><br>
             <div id="account">
         <p  >Already have an account?  
-            <a href="regisstration.html" id="login-link">Login! </a> </p> 
+            <a href="login.php" id="login-link">Login! </a> </p> 
 </div>
             <div class="social- buttons">
                 <div>
